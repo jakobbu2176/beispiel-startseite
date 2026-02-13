@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neuwieder Supermarkt</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- PRELOADER -->
+<div id="loader">
+    <div class="spinner"></div>
+</div>
+
+<!-- VIDEO BACKGROUND -->
+<div class="video-container">
+    <video autoplay muted loop playsinline>
+        <source src="video/drohne.mp4" type="video/mp4">
+    </video>
+</div>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="logo">Neuwieder Supermarkt</div>
+    <nav>
+        <a href="#">Start</a>
+        <a href="#shop">Shop</a>
+        <a href="#">Angebote</a>
+        <a href="#">Kontakt</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Premium Lebensmittel online erleben</h1>
+    <p>Frisch. Schnell. Modern.</p>
+    <button onclick="scrollToShop()">Jetzt einkaufen</button>
+</section>
+
+<!-- SHOP -->
+<section id="shop" class="shop">
+    <h2>Kategorien</h2>
+
+    <div class="grid">
+        <div class="card">🍎 Obst & Gemüse</div>
+        <div class="card">🥐 Backwaren</div>
+        <div class="card">🧊 Tiefkühlkost</div>
+        <div class="card">🥤 Getränke</div>
+        <div class="card">🥩 Fleisch & Fisch</div>
+        <div class="card">🔥 Angebote</div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Food Akademie Neuwied
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
